@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# CFNEWS Immo Article API – cURL example
+# Usage: PILOTERR_API_KEY=your-key ./article.sh
+set -euo pipefail
+
+curl -sS --fail-with-body -G "https://api.piloterr.com/v2/cfnewsimmo/article" \
+  -H "x-api-key: ${PILOTERR_API_KEY}" \
+  --data-urlencode query=https://www.cfnewsimmo.net/L-actualite/Transactions/Panattoni-deploie-ses-capitaux-en-Alsace-509791
