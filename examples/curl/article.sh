@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/cfnewsimmo/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://www.cfnewsimmo.net/L-actualite/Transactions/Panattoni-deploie-ses-capitaux-en-Alsace-509791
+  --data-urlencode query=https://www.cfnewsimmo.net/L-actualite/Transactions/Xavier-Niel-boucle-l-acquisition-du-29-FSH-510896

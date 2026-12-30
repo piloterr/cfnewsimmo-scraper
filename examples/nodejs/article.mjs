@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.cfnewsimmo.net/L-actualite/Transactions/Panattoni-deploie-ses-capitaux-en-Alsace-509791",
+  "query": "https://www.cfnewsimmo.net/L-actualite/Transactions/Xavier-Niel-boucle-l-acquisition-du-29-FSH-510896",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/cfnewsimmo/article?${params}`, {

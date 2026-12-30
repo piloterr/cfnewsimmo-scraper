@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.cfnewsimmo.net/L-actualite/Transactions/Panattoni-deploie-ses-capitaux-en-Alsace-509791',
+    'query' => 'https://www.cfnewsimmo.net/L-actualite/Transactions/Xavier-Niel-boucle-l-acquisition-du-29-FSH-510896',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/cfnewsimmo/article?' . $params);
